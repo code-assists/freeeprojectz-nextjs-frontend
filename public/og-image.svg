@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1e"/>
+      <stop offset="50%" stop-color="#1a0a2e"/>
+      <stop offset="100%" stop-color="#0a1628"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="50%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#db2777"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  
+  <!-- Glow effects -->
+  <circle cx="400" cy="200" r="250" fill="url(#glow)" opacity="0.4"/>
+  <circle cx="800" cy="400" r="200" fill="#7c3aed" opacity="0.08"/>
+  
+  <!-- Grid pattern -->
+  <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+    <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#6366f1" stroke-width="0.5" opacity="0.06"/>
+  </pattern>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  
+  <!-- Code icon -->
+  <rect x="550" y="140" width="100" height="80" rx="16" fill="url(#brand)" opacity="0.9"/>
+  <text x="600" y="195" font-family="monospace" font-size="36" fill="white" text-anchor="middle" font-weight="bold">&lt;/&gt;</text>
+  
+  <!-- Brand name -->
+  <text x="600" y="290" font-family="system-ui, -apple-system, sans-serif" font-size="64" fill="white" text-anchor="middle" font-weight="800" letter-spacing="-1">
+    Free<tspan fill="#818cf8">Projectz</tspan>
+  </text>
+  
+  <!-- Tagline -->
+  <text x="600" y="340" font-family="system-ui, -apple-system, sans-serif" font-size="24" fill="#94a3b8" text-anchor="middle" font-weight="500">
+    Premium Student Projects with Source Code
+  </text>
+  
+  <!-- Tech badges -->
+  <rect x="280" y="390" width="80" height="32" rx="16" fill="#777BB4" opacity="0.25"/>
+  <text x="320" y="411" font-family="system-ui" font-size="14" fill="#c4b5fd" text-anchor="middle" font-weight="600">PHP</text>
+  
+  <rect x="380" y="390" width="80" height="32" rx="16" fill="#ED8B00" opacity="0.25"/>
+  <text x="420" y="411" font-family="system-ui" font-size="14" fill="#fcd34d" text-anchor="middle" font-weight="600">Java</text>
+  
+  <rect x="480" y="390" width="90" height="32" rx="16" fill="#3776AB" opacity="0.25"/>
+  <text x="525" y="411" font-family="system-ui" font-size="14" fill="#93c5fd" text-anchor="middle" font-weight="600">Python</text>
+  
+  <rect x="590" y="390" width="80" height="32" rx="16" fill="#61DAFB" opacity="0.25"/>
+  <text x="630" y="411" font-family="system-ui" font-size="14" fill="#67e8f9" text-anchor="middle" font-weight="600">React</text>
+  
+  <rect x="690" y="390" width="100" height="32" rx="16" fill="#339933" opacity="0.25"/>
+  <text x="740" y="411" font-family="system-ui" font-size="14" fill="#86efac" text-anchor="middle" font-weight="600">Node.js</text>
+  
+  <rect x="810" y="390" width="100" height="32" rx="16" fill="#DD0031" opacity="0.25"/>
+  <text x="860" y="411" font-family="system-ui" font-size="14" fill="#fca5a5" text-anchor="middle" font-weight="600">Angular</text>
+  
+  <!-- Stats -->
+  <text x="350" y="510" font-family="system-ui" font-size="28" fill="white" text-anchor="middle" font-weight="700">1,200+</text>
+  <text x="350" y="535" font-family="system-ui" font-size="13" fill="#64748b" text-anchor="middle">Projects</text>
+  
+  <line x1="475" y1="495" x2="475" y2="540" stroke="#1e293b" stroke-width="1"/>
+  
+  <text x="600" y="510" font-family="system-ui" font-size="28" fill="white" text-anchor="middle" font-weight="700">20+</text>
+  <text x="600" y="535" font-family="system-ui" font-size="13" fill="#64748b" text-anchor="middle">Technologies</text>
+  
+  <line x1="725" y1="495" x2="725" y2="540" stroke="#1e293b" stroke-width="1"/>
+  
+  <text x="850" y="510" font-family="system-ui" font-size="28" fill="white" text-anchor="middle" font-weight="700">50K+</text>
+  <text x="850" y="535" font-family="system-ui" font-size="13" fill="#64748b" text-anchor="middle">Students Served</text>
+  
+  <!-- Bottom gradient line -->
+  <rect x="300" y="580" width="600" height="3" rx="2" fill="url(#brand)" opacity="0.6"/>
+  
+  <!-- URL -->
+  <text x="600" y="610" font-family="system-ui" font-size="14" fill="#475569" text-anchor="middle" font-weight="500">freeprojectz.com</text>
+</svg>
